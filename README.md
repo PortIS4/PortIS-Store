@@ -58,7 +58,7 @@ comunidad y reportar errores.
 
 ## Créditos
 
-- Proyecto: **PortIS4**
+- Proyecto: **PortIS**
 - Créditos: **SK**
 
 ## Aviso
